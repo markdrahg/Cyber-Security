@@ -1,0 +1,9 @@
+# Ignore scan artifacts
+myscan.xml
+pentest_report.json
+pentest_report.html
+
+# Ignore Python virtual environments
+venv/
+__pycache__/
+*.pyc

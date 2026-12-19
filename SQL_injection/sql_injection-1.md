@@ -25,8 +25,7 @@ setting category to +UNION+SELECT+NULL,NULL--
 '''
 
 ## Other injections
-'''
+
 '+UNION+SELECT+username,+password+FROM+users--
 SQL injection UNION attack, retrieving data from other tables
 
-'''

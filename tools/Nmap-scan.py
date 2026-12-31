@@ -10,7 +10,7 @@ from datetime import datetime
 
 # ==========================================
 # --- CONFIGURATION ---
-# Change this to the target the interviewer gives you
+# Change this to the target
 TARGET = "scanme.nmap.org" 
 # ==========================================
 
